@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>CIS 3830 - Digital Twin Interface</title>
+  <style>
+    body { background: #111; color: #0f0; font-family: monospace; text-align: center; margin: 0; padding: 20px; }
+    #hud { margin-bottom: 10px; font-size: 16px; }
+    #screen canvas { border: 2px solid #333; }
+  </style>
+  <script type="importmap">
+    {
+      "imports": {
+        "melonjs": "https://esm.run/melonjs"
+      }
+    }
+  </script>
+</head>
+<body>
+  <div id="hud">STATUS: <span id="status-text">NORMAL</span> | TEMP: <span id="temp-text">72</span>°F | LAST CMD: <span id="cmd-text">NONE</span></div>
+  <div id="screen"></div>
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>
